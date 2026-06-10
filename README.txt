@@ -62,6 +62,4 @@ VoiNhoCoffee/
 
 Sinh viên thực hiện: Huỳnh Nguyễn Huy
 
-## Phiên bản
-
-Version 1.0
+link:https://251ctt013dong-ctrl.github.io/dong_013/
