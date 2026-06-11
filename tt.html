@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voi Nhỏ Coffee</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>VOI NHỎ COFFEE</h1>
+<p>Chào mừng đến với quán cà phê của chúng tôi</p>
+<p>MSSV: 251CTT013</p>
+</header>
+
+<div class="container">
+
+<aside>
+<h3>Menu</h3>
+<ul>
+<li onclick="chonMuc('Cafe Đen')">Cafe Đen</li>
+<li onclick="chonMuc('Cafe Sữa')">Cafe Sữa</li>
+<li onclick="chonMuc('Bạc Xỉu')">Bạc Xỉu</li>
+<li onclick="chonMuc('Trà Đào')">Trà Đào</li>
+<li onclick="chonMuc('Liên Hệ')">Liên Hệ</li>
+</ul>
+
+<h3>Mục đang chọn:</h3>
+<p id="mucchon">Chưa chọn</p>
+</aside>
+
+<main>
+
+<h2>Danh Sách Đồ Uống</h2>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?1">
+<h3>Cafe Đen</h3>
+<p>Hương vị đậm đà truyền thống.</p>
+<button onclick="hienThi('Cafe Đen','25.000 VNĐ')">Chi Tiết</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?2">
+<h3>Cafe Sữa</h3>
+<p>Cafe kết hợp sữa đặc thơm ngon.</p>
+<button onclick="hienThi('Cafe Sữa','30.000 VNĐ')">Chi Tiết</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?3">
+<h3>Bạc Xỉu</h3>
+<p>Thức uống ngọt nhẹ, dễ uống.</p>
+<button onclick="hienThi('Bạc Xỉu','35.000 VNĐ')">Chi Tiết</button>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/300/200?4">
+<h3>Trà Đào</h3>
+<p>Trà đào thanh mát, giải khát.</p>
+<button onclick="hienThi('Trà Đào','28.000 VNĐ')">Chi Tiết</button>
+</div>
+
+<div class="info">
+<h3>Đồ uống đã chọn</h3>
+<p id="tenDoUong">Chưa chọn</p>
+
+<h3>Giá tiền</h3>
+<p id="giaTien">0 VNĐ</p>
+
+<h3>Thông báo</h3>
+<p id="thongBao">Vui lòng chọn đồ uống.</p>
+</div>
+
+</main>
+</div>
+
+<footer>
+<p>Địa chỉ: Phú Yên</p>
+<p>Hotline: 0909 999 999</p>
+</footer>
+</body>
+</html>
